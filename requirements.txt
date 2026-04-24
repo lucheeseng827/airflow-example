@@ -7,7 +7,7 @@ apache-airflow-providers-microsoft-azure>=8.0.0
 
 # Database providers
 apache-airflow-providers-postgres>=5.0.0
-apache-airflow-providers-mysql>=5.0.0
+apache-airflow-providers-mysql>=6.3.1
 apache-airflow-providers-mongo>=4.0.0
 apache-airflow-providers-redis>=3.0.0
 
