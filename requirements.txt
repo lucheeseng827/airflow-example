@@ -19,4 +19,4 @@ apache-airflow-providers-http>=4.0.0
 
 # Additional utilities
 pandas>=2.0.0
-requests>=2.31.0
+requests>=2.32.5
